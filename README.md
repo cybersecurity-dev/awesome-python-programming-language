@@ -1,9 +1,64 @@
 <div align="center">
     <p align="center">
         <a href="https://wikipedia.org/wiki/Python_(programming_language)">
-          <img width="10%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/python.svg" />
+          <img width="7%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/python.svg" />
         </a>
     </p>
+
+```mermaid
+ishikawa-beta
+  Python Programming - 12-Month Roadmap
+    Months 1-2: Foundations
+      Syntax and functions
+      Lists and dictionaries
+      Comprehensions
+      Text processing
+
+    Months 3-4: Program Design
+      Modules and packages
+      Exceptions and files
+      Classes and data classes
+      Composition and protocols
+
+    Months 5-6: Pythonic Data Processing
+      Iterators and generators
+      Decorators
+      JSON and CSV
+      SQL and SQLite
+
+    Months 7-8: Quality and APIs
+      pytest
+      Type hints and mypy
+      FastAPI and Pydantic
+      Authentication
+
+    Months 9-10: Automation and Async
+      CLI automation
+      Docker and CI
+      Threads and processes
+      asyncio
+
+    Months 11-12: Advanced Python
+      NumPy and pandas
+      Profiling and optimization
+      Software architecture
+      Portfolio project
+```
+
+# **`Awesome`** [Python](https://www.python.org/) Programming Language [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+</div>
+
+[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)]()
+[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/Python/new/)
+
+<p align="center">
+    <a href="https://github.com/cybersecurity-dev/"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/github.svg" alt="GitHub"></a>
+    &nbsp;
+    <a href="https://www.youtube.com/@CyberThreatDefense"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
+    &nbsp;
+    <a href="https://cyberthreatdefence.com/my_awesome_lists"><img height="20" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/blog.svg" alt="My Awesome Lists"></a>
+    <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
+</p>
 
 ```mermaid
 timeline
@@ -21,21 +76,6 @@ timeline
     2022 : Python 3.11 performance improvements
     2024+ : AI, ML, Cloud and Cybersecurity expansion
 ```
-
-# **`Awesome`** [Python](https://www.python.org/) Programming Language [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-</div>
-
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)]()
-[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/Python/new/)
-
-<p align="center">
-    <a href="https://github.com/cybersecurity-dev/"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/github.svg" alt="GitHub"></a>
-    &nbsp;
-    <a href="https://www.youtube.com/@CyberThreatDefense"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
-    &nbsp;
-    <a href="https://cyberthreatdefence.com/my_awesome_lists"><img height="20" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/blog.svg" alt="My Awesome Lists"></a>
-    <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
-</p>
 
 ## 📖 Contents
 - [Library](#library)
